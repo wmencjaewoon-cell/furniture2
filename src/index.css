@@ -1,0 +1,65 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Nanum+Myeongjo:wght@400;700;800&family=Noto+Sans+KR:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background-50: 0.992 0.009 86; --background-100: 0.973 0.019 84;
+  --background-200: 0.94 0.03 81; --background-300: 0.90 0.041 78;
+  --background-400: 0.84 0.048 75; --background-500: 0.74 0.06 72;
+  --background-600: 0.62 0.058 68; --background-700: 0.49 0.052 64;
+  --background-800: 0.37 0.044 60; --background-900: 0.27 0.035 56;
+  --background-950: 0.19 0.027 52;
+
+  --primary-50: 0.965 0.018 74; --primary-100: 0.925 0.032 72;
+  --primary-200: 0.85 0.052 69; --primary-300: 0.75 0.072 65;
+  --primary-400: 0.64 0.087 60; --primary-500: 0.53 0.09 55;
+  --primary-600: 0.45 0.08 51; --primary-700: 0.35 0.068 47;
+  --primary-800: 0.275 0.054 44; --primary-900: 0.215 0.043 42;
+  --primary-950: 0.145 0.03 39;
+
+  --accent-50: 0.975 0.021 91; --accent-100: 0.94 0.043 88;
+  --accent-200: 0.88 0.074 84; --accent-300: 0.80 0.095 82;
+  --accent-400: 0.72 0.105 78; --accent-500: 0.63 0.10 74;
+  --accent-600: 0.53 0.09 69; --accent-700: 0.43 0.074 64;
+  --accent-800: 0.36 0.061 56; --accent-900: 0.29 0.046 53;
+  --accent-950: 0.19 0.03 50;
+
+  --secondary-50: 0.97 0.012 64; --secondary-100: 0.93 0.023 62;
+  --secondary-200: 0.86 0.04 59; --secondary-300: 0.77 0.058 56;
+  --secondary-400: 0.67 0.071 52; --secondary-500: 0.57 0.075 48;
+  --secondary-600: 0.48 0.067 45; --secondary-700: 0.39 0.055 42;
+  --secondary-800: 0.32 0.044 40; --secondary-900: 0.26 0.034 38;
+  --secondary-950: 0.18 0.023 36;
+
+  --foreground-50: 0.965 0.009 65; --foreground-100: 0.91 0.014 62;
+  --foreground-200: 0.81 0.019 59; --foreground-300: 0.70 0.024 56;
+  --foreground-400: 0.59 0.028 53; --foreground-500: 0.49 0.03 50;
+  --foreground-600: 0.41 0.031 47; --foreground-700: 0.34 0.03 44;
+  --foreground-800: 0.275 0.028 41; --foreground-900: 0.225 0.025 39;
+  --foreground-950: 0.16 0.02 36;
+
+  --font-heading: 'Cormorant Garamond', 'Nanum Myeongjo', serif;
+  --font-body: 'Noto Sans KR', sans-serif;
+  --font-label: 'Noto Sans KR', sans-serif;
+}
+
+@layer base {
+  * { @apply border-primary-200; }
+  html { @apply scroll-smooth bg-background-50; }
+  body { @apply m-0 min-w-[320px] overflow-x-hidden bg-background-50 font-body text-foreground-900 antialiased; }
+  h1, h2, h3, h4 { @apply font-heading; }
+  button, a, select, input[type='checkbox'] { @apply cursor-pointer; }
+  button { @apply whitespace-nowrap; }
+  ::selection { @apply bg-accent-200 text-primary-950; }
+}
+
+@layer utilities {
+  .section-shell { @apply mx-auto w-full max-w-[1440px] px-6 lg:px-12 xl:px-20; }
+  .eyebrow { @apply font-label text-xs font-semibold uppercase tracking-[0.28em] text-accent-700; }
+  .focus-ring { @apply focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-500 focus-visible:ring-offset-2; }
+  .gold-rule { @apply h-px w-full bg-gradient-to-r from-transparent via-accent-500/80 to-transparent; }
+  .editorial-number { @apply font-heading font-medium leading-none text-accent-500/25; }
+  .text-balance { text-wrap: balance; }
+}
