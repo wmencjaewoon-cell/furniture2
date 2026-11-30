@@ -3,6 +3,7 @@ export const koCommon = {
   skip: '본문으로 바로가기',
   nav: { home: '홈', portfolio: '포트폴리오', brand: '브랜드', contact: '문의', inquiry: '제작 문의', open: '메뉴 열기', close: '메뉴 닫기', language: 'English' },
   common: { learnMore: '자세히 보기', viewAll: '전체 포트폴리오 보기', inquire: '제작 문의하기', close: '닫기', previous: '이전 작품', next: '다음 작품', viewDetail: '작품 상세 보기', required: '필수', unitWorks: '점', phone: '전화', email: '이메일', address: '주소', hours: '운영시간' },
+  quickLinks: { label: '빠른 메뉴', inquiry: '견적문의', instagram: '인스타', blog: '블로그' },
   home: {
     hero: {
       slides: [
@@ -20,7 +21,7 @@ export const koCommon = {
   portfolio: {
     hero: { eyebrow: 'OUR PORTFOLIO', title: '공간과 삶을 잇는 가구', description: '각기 다른 일상과 공간을 세심히 읽어 완성한 우명가구의 작업 기록입니다.', imageAlt: '맞춤 원목 가구가 놓인 공간' },
     filter: { label: '작품 카테고리', count: '현재 {{count}}개 작품', all: '전체', dining: '다이닝', living: '리빙', bedroom: '베드룸', office: '오피스', hospitality: '호스피탈리티' },
-    modal: { story: '작품 이야기', info: 'PROJECT INFO', gallery: 'DETAIL GALLERY', location: '위치', year: '연도', designer: '디자이너', imageAlt: '{{title}} 상세 이미지 {{index}}' },
+    modal: { story: '작품 이야기', info: 'PROJECT INFO', gallery: 'DETAIL GALLERY', location: '위치', year: '연도', designer: '디자이너', imageAlt: '{{title}} 상세 이미지 {{index}}', enlargeImage: '{{title}} 사진 크게 보기', previousImage: '이전 사진', nextImage: '다음 사진' },
     cta: { eyebrow: 'YOUR OWN PIECE', title: '다음 작품은 당신의 공간에서', description: '공간의 크기와 쓰임, 원하는 분위기를 들려주세요. 맞춤 제작의 첫 상담은 가볍게 시작됩니다.' }
   },
   brand: {
@@ -39,6 +40,6 @@ export const koCommon = {
     visit: { eyebrow: 'SHOWROOM', title: '성수 쇼룸에서 만나요', description: '원목 샘플과 마감의 차이를 직접 비교하고, 전문 디자이너와 상담하실 수 있습니다.', subway: '지하철', subwayText: '2호선 성수역 3번 출구에서 도보 7분', parking: '주차', parkingText: '건물 뒤편 전용 주차 3대, 방문 전 예약 필수', hours: '운영시간', hoursText: '화–토 10:00–18:00 · 일·월 휴무', call: '방문 전 전화하기', mapTitle: '우명가구 성수 쇼룸 지도' },
     faq: { eyebrow: 'FAQ', title: '자주 묻는 질문', description: '맞춤 제작 전 궁금해하시는 내용을 모았습니다.', open: '답변 열기', close: '답변 닫기' }
   },
-  footer: { description: '시간이 흐를수록 깊어지는 프리미엄 원목 맞춤 가구를 만듭니다.', menu: '메뉴', contact: '연락처', hours: '운영시간', weekdays: '월–금 09:00–18:00', saturday: '토요일 10:00–13:00', closed: '일·월요일 휴무', address: '부산 기장군 오시리아스퀘어', rights: '© 2026 WOOMYEONG FURNITURE. ALL RIGHTS RESERVED.', privacy: '개인정보처리방침', terms: '이용약관' },
+  footer: { description: '공간의 혁신을 디자인 하다.', menu: '메뉴', contact: '연락처', hours: '운영시간', weekdays: '월–금 09:00–18:00', saturday: '토요일 10:00–13:00', closed: '일·월요일 휴무', address: '부산 기장군 오시리아스퀘어', rights: '© 2026 WOOMYEONG FURNITURE. ALL RIGHTS RESERVED.', privacy: '개인정보처리방침', terms: '이용약관' },
   notFound: { code: '404', eyebrow: 'PAGE NOT FOUND', title: '요청하신 페이지를 찾을 수 없습니다', description: '주소가 변경되었거나 더 이상 제공되지 않는 페이지입니다.', button: '홈으로 돌아가기' }
 } as const;

@@ -4,6 +4,7 @@ import { i18n } from '@/i18n';
 import { AppRoutes, navigatePromise } from '@/router';
 import Navbar from '@/components/feature/Navbar';
 import Footer from '@/components/feature/Footer';
+import FloatingQuickLinks from '@/components/feature/FloatingQuickLinks';
 
 export default function App() {
   return (
@@ -19,6 +20,7 @@ export default function App() {
         <main id="main-content">
           <AppRoutes externalNavigate={window.REACT_APP_NAVIGATE} navigatePromise={navigatePromise} />
         </main>
+        <FloatingQuickLinks />
         <Footer />
       </BrowserRouter>
     </I18nextProvider>
