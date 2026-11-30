@@ -9,14 +9,12 @@ export interface ProjectInfo {
   scope?: string;
 }
 
-export interface PortfolioWork {
-  id: string;
-  category: WorkCategory;
-  title: string;
+export interface ProjectInfo {
   location: string;
   year: string;
-  image: string;
-  gallery: [string, string];
-  story: [string, string];
-  info: ProjectInfo;
+  designer?: string;
+  wood?: string;
+  finish?: string;
+  dimensions?: string;
+  scope?: string;
 }
